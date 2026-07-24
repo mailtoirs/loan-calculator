@@ -1,0 +1,17 @@
+{
+  "name": "ai-training",
+  "version": "0.1.0",
+  "description": "Loan Calculator - HTML/JavaScript project",
+  "type": "module",
+  "scripts": {
+    "start": "http-server src -p 8080 -c-1",
+    "dev": "http-server src -p 8080 -c-1 -o",
+    "test:e2e": "playwright test",
+    "test:e2e:ui": "playwright test --ui",
+    "test:e2e:report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.47.0",
+    "http-server": "^14.1.1"
+  }
+}

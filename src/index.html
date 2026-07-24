@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loan Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="auth-shell">
+        <div class="card auth-card">
+            <h1>Loan Calculator</h1>
+            <p style="text-align:center;color:var(--muted)">Redirecting…</p>
+        </div>
+    </div>
+    <script type="module">
+        import { isLoggedIn } from './js/auth.js';
+        window.location.href = isLoggedIn() ? 'loan.html' : 'login.html';
+    </script>
+</body>
+</html>
